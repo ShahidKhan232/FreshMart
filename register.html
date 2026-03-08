@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a FreshMart account to start shopping fresh groceries online.">
+  <title>Register — FreshMart</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="top-bar"><div class="container d-flex justify-content-between align-items-center flex-wrap"><div><i class="fas fa-map-marker-alt me-1"></i> Free delivery on orders over $50</div><div class="d-flex gap-3"><a href="track-order.html"><i class="fas fa-truck me-1"></i>Track Order</a><a href="faq.html"><i class="fas fa-question-circle me-1"></i>Help</a></div></div></div>
+  <nav class="navbar navbar-expand-lg"><div class="container"><a class="navbar-brand" href="index.html"><i class="fas fa-leaf"></i>FreshMart</a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="mainNav"><div class="search-bar flex-grow-1 mx-lg-4 my-2 my-lg-0"><i class="fas fa-search search-icon"></i><input type="text" class="form-control" placeholder="Search for groceries..."></div><ul class="navbar-nav align-items-center gap-1"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li><li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li><li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li><li class="nav-item"><a class="nav-link cart-icon" href="cart.html"><i class="fas fa-shopping-cart"></i><span class="cart-badge">0</span></a></li><li class="nav-item"><a class="nav-link" href="wishlist.html"><i class="fas fa-heart"></i></a></li><li class="nav-item"><a class="nav-link" href="login.html"><i class="fas fa-user"></i></a></li></ul></div></div></nav>
+
+  <section class="section-padding" style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9);min-height:80vh;display:flex;align-items:center;">
+    <div class="container">
+      <div class="auth-card" style="max-width:520px;">
+        <div class="text-center mb-3"><i class="fas fa-leaf fa-2x" style="color:var(--primary);"></i></div>
+        <h2>Create Account</h2>
+        <p class="text-center text-muted mb-4">Join FreshMart for fresh groceries delivered daily</p>
+        <form>
+          <div class="row g-3">
+            <div class="col-md-6"><label class="form-label">First Name</label><input type="text" class="form-control" placeholder="John"></div>
+            <div class="col-md-6"><label class="form-label">Last Name</label><input type="text" class="form-control" placeholder="Doe"></div>
+          </div>
+          <div class="mb-3 mt-3"><label class="form-label">Email Address</label><input type="email" class="form-control" placeholder="john@example.com"></div>
+          <div class="mb-3"><label class="form-label">Phone Number</label><input type="tel" class="form-control" placeholder="+1 (555) 000-0000"></div>
+          <div class="mb-3"><label class="form-label">Password</label><input type="password" class="form-control" placeholder="Min. 8 characters"></div>
+          <div class="mb-3"><label class="form-label">Confirm Password</label><input type="password" class="form-control" placeholder="Re-enter password"></div>
+          <div class="form-check mb-3"><input class="form-check-input" type="checkbox" id="agree"><label class="form-check-label" for="agree">I agree to the <a href="terms.html" style="color:var(--primary);">Terms & Conditions</a> and <a href="privacy-policy.html" style="color:var(--primary);">Privacy Policy</a></label></div>
+          <div class="form-check mb-4"><input class="form-check-input" type="checkbox" id="newsletter" checked><label class="form-check-label" for="newsletter">Subscribe to newsletter for exclusive deals</label></div>
+          <button type="submit" class="btn btn-primary"><i class="fas fa-user-plus me-2"></i>Create Account</button>
+        </form>
+        <div class="divider"><span>or sign up with</span></div>
+        <div class="social-login">
+          <a href="#" style="color:#4267B2;"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" style="color:#DB4437;"><i class="fab fa-google"></i></a>
+          <a href="#" style="color:#333;"><i class="fab fa-apple"></i></a>
+        </div>
+        <p class="text-center mt-4 mb-0">Already have an account? <a href="login.html" style="color:var(--primary);font-weight:600;">Login</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="row g-4"><div class="col-lg-3 col-md-6"><h5><i class="fas fa-leaf me-2" style="color:var(--primary)"></i>FreshMart</h5><p style="font-size:0.9rem;">Your trusted online grocery store.</p></div><div class="col-lg-3 col-md-6"><h5>Quick Links</h5><a href="about.html">About Us</a><a href="shop.html">Shop</a><a href="contact.html">Contact Us</a></div><div class="col-lg-3 col-md-6"><h5>Customer Service</h5><a href="faq.html">FAQ</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms</a></div><div class="col-lg-3 col-md-6"><h5>Contact Us</h5><div class="contact-info"><p><i class="fas fa-phone"></i> +1 (555) 123-4567</p><p><i class="fas fa-envelope"></i> hello@freshmart.com</p></div></div></div><div class="footer-bottom"><p class="mb-0">&copy; 2026 FreshMart. All Rights Reserved.</p></div></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

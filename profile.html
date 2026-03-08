@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage your FreshMart account, addresses, and preferences.">
+  <title>My Account — FreshMart</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="top-bar"><div class="container d-flex justify-content-between align-items-center flex-wrap"><div><i class="fas fa-map-marker-alt me-1"></i> Free delivery on orders over $50</div><div class="d-flex gap-3"><a href="track-order.html"><i class="fas fa-truck me-1"></i>Track Order</a><a href="faq.html"><i class="fas fa-question-circle me-1"></i>Help</a></div></div></div>
+  <nav class="navbar navbar-expand-lg"><div class="container"><a class="navbar-brand" href="index.html"><i class="fas fa-leaf"></i>FreshMart</a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="mainNav"><div class="search-bar flex-grow-1 mx-lg-4 my-2 my-lg-0"><i class="fas fa-search search-icon"></i><input type="text" class="form-control" placeholder="Search for groceries..."></div><ul class="navbar-nav align-items-center gap-1"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li><li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li><li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li><li class="nav-item"><a class="nav-link cart-icon" href="cart.html"><i class="fas fa-shopping-cart"></i><span class="cart-badge">0</span></a></li><li class="nav-item"><a class="nav-link" href="wishlist.html"><i class="fas fa-heart"></i></a></li><li class="nav-item"><a class="nav-link active" href="profile.html"><i class="fas fa-user"></i></a></li></ul></div></div></nav>
+
+  <section class="page-banner"><div class="container"><h2>My Account</h2><nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active">My Account</li></ol></nav></div></section>
+
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-3">
+          <div class="account-sidebar">
+            <div class="user-info">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+              <h6 class="mb-0">John Doe</h6>
+              <small>john@example.com</small>
+            </div>
+            <nav class="nav flex-column">
+              <a class="nav-link active" href="profile.html"><i class="fas fa-user"></i>Profile</a>
+              <a class="nav-link" href="orders.html"><i class="fas fa-box"></i>My Orders</a>
+              <a class="nav-link" href="wishlist.html"><i class="fas fa-heart"></i>Wishlist</a>
+              <a class="nav-link" href="track-order.html"><i class="fas fa-truck"></i>Track Order</a>
+              <a class="nav-link" href="#"><i class="fas fa-map-marker-alt"></i>Addresses</a>
+              <a class="nav-link" href="#"><i class="fas fa-credit-card"></i>Payment Methods</a>
+              <a class="nav-link" href="#"><i class="fas fa-bell"></i>Notifications</a>
+              <a class="nav-link" href="login.html"><i class="fas fa-sign-out-alt"></i>Logout</a>
+            </nav>
+          </div>
+        </div>
+        <div class="col-lg-9">
+          <!-- Dashboard Overview -->
+          <div class="row g-4 mb-4">
+            <div class="col-md-4">
+              <div class="p-4 rounded text-center" style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9);">
+                <i class="fas fa-box fa-2x mb-2" style="color:var(--primary);"></i>
+                <h3 class="fw-bold mb-0">12</h3>
+                <p class="mb-0 text-muted">Total Orders</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-4 rounded text-center" style="background:linear-gradient(135deg,#fff3e0,#ffe0b2);">
+                <i class="fas fa-heart fa-2x mb-2" style="color:var(--secondary);"></i>
+                <h3 class="fw-bold mb-0">8</h3>
+                <p class="mb-0 text-muted">Wishlist Items</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-4 rounded text-center" style="background:linear-gradient(135deg,#e3f2fd,#bbdefb);">
+                <i class="fas fa-star fa-2x mb-2" style="color:var(--accent);"></i>
+                <h3 class="fw-bold mb-0">350</h3>
+                <p class="mb-0 text-muted">Reward Points</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Profile Form -->
+          <div class="card border-0 shadow-sm">
+            <div class="card-header bg-white py-3"><h5 class="mb-0 fw-bold"><i class="fas fa-edit me-2 text-success"></i>Personal Information</h5></div>
+            <div class="card-body p-4">
+              <form class="checkout-form">
+                <div class="row g-3">
+                  <div class="col-md-6"><label class="form-label">First Name</label><input type="text" class="form-control" value="John"></div>
+                  <div class="col-md-6"><label class="form-label">Last Name</label><input type="text" class="form-control" value="Doe"></div>
+                  <div class="col-md-6"><label class="form-label">Email Address</label><input type="email" class="form-control" value="john@example.com"></div>
+                  <div class="col-md-6"><label class="form-label">Phone Number</label><input type="tel" class="form-control" value="+1 (555) 123-4567"></div>
+                  <div class="col-12"><label class="form-label">Date of Birth</label><input type="date" class="form-control" value="1990-05-15"></div>
+                </div>
+                <button type="submit" class="btn btn-primary-custom mt-3"><i class="fas fa-save me-2"></i>Save Changes</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Addresses -->
+          <div class="card border-0 shadow-sm mt-4">
+            <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+              <h5 class="mb-0 fw-bold"><i class="fas fa-map-marker-alt me-2 text-success"></i>Saved Addresses</h5>
+              <button class="btn btn-sm btn-primary-custom"><i class="fas fa-plus me-1"></i>Add New</button>
+            </div>
+            <div class="card-body p-4">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="p-3 border rounded" style="border-color:var(--primary) !important;">
+                    <div class="d-flex justify-content-between"><span class="badge" style="background:var(--primary);">Default</span><div><a href="#" class="text-muted me-2"><i class="fas fa-edit"></i></a><a href="#" class="text-danger"><i class="fas fa-trash"></i></a></div></div>
+                    <h6 class="mt-2 mb-1">Home</h6>
+                    <p class="text-muted mb-0" style="font-size:0.88rem;">123 Main Street, Apt 4B<br>New York, NY 10001<br>+1 (555) 123-4567</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="p-3 border rounded">
+                    <div class="d-flex justify-content-between"><span class="badge bg-secondary">Other</span><div><a href="#" class="text-muted me-2"><i class="fas fa-edit"></i></a><a href="#" class="text-danger"><i class="fas fa-trash"></i></a></div></div>
+                    <h6 class="mt-2 mb-1">Office</h6>
+                    <p class="text-muted mb-0" style="font-size:0.88rem;">456 Business Ave, Suite 200<br>New York, NY 10002<br>+1 (555) 987-6543</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="row g-4"><div class="col-lg-3 col-md-6"><h5><i class="fas fa-leaf me-2" style="color:var(--primary)"></i>FreshMart</h5><p style="font-size:0.9rem;">Your trusted online grocery store.</p><div class="social-icons mt-3"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div><div class="col-lg-3 col-md-6"><h5>Quick Links</h5><a href="about.html">About Us</a><a href="shop.html">Shop</a><a href="offers.html">Special Offers</a><a href="blog.html">Blog</a><a href="contact.html">Contact Us</a></div><div class="col-lg-3 col-md-6"><h5>Customer Service</h5><a href="profile.html">My Account</a><a href="orders.html">Order History</a><a href="track-order.html">Track Order</a><a href="faq.html">FAQ</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms</a></div><div class="col-lg-3 col-md-6"><h5>Contact Us</h5><div class="contact-info"><p><i class="fas fa-map-marker-alt"></i> 123 Green Street, Fresh City</p><p><i class="fas fa-phone"></i> +1 (555) 123-4567</p><p><i class="fas fa-envelope"></i> hello@freshmart.com</p></div></div></div><div class="footer-bottom"><p class="mb-0">&copy; 2026 FreshMart. All Rights Reserved.</p></div></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

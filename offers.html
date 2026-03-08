@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Special offers and deals at FreshMart. Save big on groceries.">
+  <title>Special Offers — FreshMart</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="top-bar"><div class="container d-flex justify-content-between align-items-center flex-wrap"><div><i class="fas fa-map-marker-alt me-1"></i> Free delivery on orders over $50</div><div class="d-flex gap-3"><a href="track-order.html"><i class="fas fa-truck me-1"></i>Track Order</a><a href="faq.html"><i class="fas fa-question-circle me-1"></i>Help</a></div></div></div>
+  <nav class="navbar navbar-expand-lg"><div class="container"><a class="navbar-brand" href="index.html"><i class="fas fa-leaf"></i>FreshMart</a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="mainNav"><div class="search-bar flex-grow-1 mx-lg-4 my-2 my-lg-0"><i class="fas fa-search search-icon"></i><input type="text" class="form-control" placeholder="Search..."></div><ul class="navbar-nav align-items-center gap-1"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li><li class="nav-item"><a class="nav-link active" href="offers.html">Offers</a></li><li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li><li class="nav-item"><a class="nav-link cart-icon" href="cart.html"><i class="fas fa-shopping-cart"></i><span class="cart-badge">0</span></a></li><li class="nav-item"><a class="nav-link" href="wishlist.html"><i class="fas fa-heart"></i></a></li><li class="nav-item"><a class="nav-link" href="login.html"><i class="fas fa-user"></i></a></li></ul></div></div></nav>
+
+  <section class="page-banner" style="background:linear-gradient(135deg,#ff6b35,#f7c948);"><div class="container"><h2 style="color:white;">🔥 Special Offers</h2><p class="mb-2" style="color:rgba(255,255,255,0.9);">Grab the hottest deals before they expire!</p><nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html" style="color:rgba(255,255,255,0.8);">Home</a></li><li class="breadcrumb-item active" style="color:white;">Offers</li></ol></nav></div></section>
+
+  <!-- Flash Sale Banner -->
+  <section class="deal-banner my-0" style="border-radius:0;">
+    <div class="container text-center py-4">
+      <h3 class="text-white fw-bold mb-1">⚡ Flash Sale — Ends Tonight!</h3>
+      <p class="text-white-50 mb-2">Use code <strong class="text-white">FRESH30</strong> for extra 30% off</p>
+      <div class="countdown d-flex gap-3 justify-content-center" id="countdown"><div class="countdown-item"><span id="hours">08</span><small>Hours</small></div><div class="countdown-item"><span id="minutes">45</span><small>Minutes</small></div><div class="countdown-item"><span id="seconds">12</span><small>Seconds</small></div></div>
+    </div>
+  </section>
+
+  <!-- Offer Cards -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-md-4"><div class="offer-card" style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9);text-align:center;padding:30px;border-radius:var(--radius);"><h3 class="fw-bold" style="color:var(--primary);">Buy 2 Get 1 Free</h3><p class="text-muted">On all organic fruits</p><a href="fruits.html" class="btn btn-primary-custom btn-sm">Shop Now</a></div></div>
+        <div class="col-md-4"><div class="offer-card" style="background:linear-gradient(135deg,#fff3e0,#ffe0b2);text-align:center;padding:30px;border-radius:var(--radius);"><h3 class="fw-bold" style="color:var(--secondary);">Flat 40% OFF</h3><p class="text-muted">On dairy products</p><a href="dairy.html" class="btn btn-primary-custom btn-sm">Shop Now</a></div></div>
+        <div class="col-md-4"><div class="offer-card" style="background:linear-gradient(135deg,#fce4ec,#f8bbd0);text-align:center;padding:30px;border-radius:var(--radius);"><h3 class="fw-bold" style="color:#e91e63;">Free Delivery</h3><p class="text-muted">On orders above $25 today</p><a href="shop.html" class="btn btn-primary-custom btn-sm">Shop Now</a></div></div>
+      </div>
+
+      <h3 class="fw-bold mb-4">🏷️ Today's Best Deals</h3>
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-4 col-sm-6"><div class="product-card"><div class="product-img"><span class="product-badge badge-sale">-40%</span><img src="https://cdn.pixabay.com/photo/2016/01/05/13/58/apple-1122537_640.jpg" alt="Apples"></div><div class="product-info"><span class="product-category">Fruits</span><h5 class="product-name"><a href="product-detail.html">Organic Red Apples</a></h5><span class="product-weight">1 kg</span><div class="product-price"><span class="price-current">$2.99</span><span class="price-old">$4.99</span></div><button class="btn-add-cart" onclick="addToCart('Apples',2.99,'#')"><i class="fas fa-cart-plus"></i> Add to Cart</button></div></div></div>
+        <div class="col-lg-3 col-md-4 col-sm-6"><div class="product-card"><div class="product-img"><span class="product-badge badge-sale">-35%</span><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIrP2OaWW-36lBnzOuqHQpZ9Ll0_5UdU8czw&s" alt="Salmon"></div><div class="product-info"><span class="product-category">Seafood</span><h5 class="product-name"><a href="product-detail.html">Atlantic Salmon</a></h5><span class="product-weight">400g</span><div class="product-price"><span class="price-current">$8.49</span><span class="price-old">$12.99</span></div><button class="btn-add-cart" onclick="addToCart('Salmon',8.49,'#')"><i class="fas fa-cart-plus"></i> Add to Cart</button></div></div></div>
+        <div class="col-lg-3 col-md-4 col-sm-6"><div class="product-card"><div class="product-img"><span class="product-badge badge-sale">-50%</span><img src="https://cdn.pixabay.com/photo/2017/01/11/11/33/cake-1971556_640.jpg" alt="Yogurt"></div><div class="product-info"><span class="product-category">Dairy</span><h5 class="product-name"><a href="product-detail.html">Greek Yogurt</a></h5><span class="product-weight">500g</span><div class="product-price"><span class="price-current">$1.75</span><span class="price-old">$3.49</span></div><button class="btn-add-cart" onclick="addToCart('Yogurt',1.75,'#')"><i class="fas fa-cart-plus"></i> Add to Cart</button></div></div></div>
+        <div class="col-lg-3 col-md-4 col-sm-6"><div class="product-card"><div class="product-img"><span class="product-badge badge-sale">-25%</span><img src="https://cdn.pixabay.com/photo/2017/01/20/15/12/orange-juice-1995056_640.jpg" alt="OJ"></div><div class="product-info"><span class="product-category">Beverages</span><h5 class="product-name"><a href="product-detail.html">Orange Juice</a></h5><span class="product-weight">1 Liter</span><div class="product-price"><span class="price-current">$2.99</span><span class="price-old">$3.99</span></div><button class="btn-add-cart" onclick="addToCart('OJ',2.99,'#')"><i class="fas fa-cart-plus"></i> Add to Cart</button></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter"><div class="container text-center"><h3>Get Exclusive Offers in Your Inbox</h3><p class="mb-3">Subscribe for weekly deals and coupons</p><div class="row justify-content-center"><div class="col-md-5"><div class="input-group"><input type="email" class="form-control" placeholder="Your email address"><button class="btn btn-primary-custom">Subscribe</button></div></div></div></div></section>
+
+  <footer class="footer"><div class="container"><div class="row g-4"><div class="col-lg-3 col-md-6"><h5><i class="fas fa-leaf me-2" style="color:var(--primary)"></i>FreshMart</h5><p style="font-size:0.9rem;">Your trusted online grocery store.</p></div><div class="col-lg-3 col-md-6"><h5>Quick Links</h5><a href="about.html">About Us</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a></div><div class="col-lg-3 col-md-6"><h5>Customer Service</h5><a href="faq.html">FAQ</a><a href="privacy-policy.html">Privacy</a><a href="terms.html">Terms</a></div><div class="col-lg-3 col-md-6"><h5>Contact</h5><div class="contact-info"><p><i class="fas fa-phone"></i> +1 (555) 123-4567</p><p><i class="fas fa-envelope"></i> hello@freshmart.com</p></div></div></div><div class="footer-bottom"><p class="mb-0">&copy; 2026 FreshMart. All Rights Reserved.</p></div></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
